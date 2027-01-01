@@ -1,0 +1,5 @@
+# Site settings. Your own content repository has its own site.yml.
+name: Family Recipes
+tagline: from our kitchen to yours
+# tags that only say where a recipe came from, left out of the Browse filters ("imported" always is)
+quiet_tags: []

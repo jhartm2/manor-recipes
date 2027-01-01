@@ -1,0 +1,3 @@
+title: "The Sample Family"
+# the heading for the recipes directly in this folder; each subfolder with a _collection.yml is a collection
+main: "Weeknight Dinners"
